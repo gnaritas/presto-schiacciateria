@@ -1,0 +1,8 @@
+{
+  "name": "presto-schiacciateria-site",
+  "version": "1.0.0",
+  "description": "Presto Schiacciateria — Indianapolis IN (t_fe897e89) template-v2 static site + contact relay",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=20" }
+}
