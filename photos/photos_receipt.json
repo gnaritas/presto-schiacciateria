@@ -1,0 +1,62 @@
+{
+ "slug": "presto-schiacciateria",
+ "biz": "Presto Schiacciateria",
+ "detail_name": "Presto Schiacciateria Indy",
+ "matched_name": "Presto Schiacciateria Indy",
+ "matched_addr": "849 Massachusetts Ave, Indianapolis, IN 46204",
+ "fid": "0x886b51005c59e0db:0xe01797f75c254cf8",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-18T16:11:48-0800",
+ "count": 6,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgPH-aejZ-fzsQHvQbAMw_7X4n_8J2rJrUmFS9A2fj--4t6mGVZOVcNXI7tzQCnwYwbisB0SJbs2aQqoywKHMmwo0etl6nezf_OKCbPAm7XqbjXdYhixU2JTRl92tEHImyzj6swV1HugHiq=w900-h675-p-k-no",
+   "bytes": 308564,
+   "w": 900,
+   "h": 675,
+   "sha256": "7f8c837de3940764"
+  },
+  {
+   "file": "photo-2.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg9QwnkiAKiZ3RWoMgdIXtsFtz_nVQcy5oEHoYkZfGB2euQmJ2BV343RPF52_sWXoYdbWTgDiMaqczVaFDRaMozcNUH7Lc4M5kr0a12NsImsgnMULbjuSATFe4GL9NrdrJbABrSSPLkj62C=w900-h675-p-k-no",
+   "bytes": 53509,
+   "w": 900,
+   "h": 675,
+   "sha256": "971f38537efcbcb8"
+  },
+  {
+   "file": "photo-3.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjkwhOyjWF-NtWyZeb_TmTNKwpN8Bfdfc-aWTSdbdIwLDyYCZvjg-qYX-EzTtXNNwy7veZblf7Smk8SgWWfMTf__Lxyw1itGs1CdsvyXDpyGZnRj80YP2lQWjf2UA3Zc77eG0vOtGdKhvi9=w900-h675-p-k-no",
+   "bytes": 294270,
+   "w": 900,
+   "h": 675,
+   "sha256": "633b24beda9c6c69"
+  },
+  {
+   "file": "photo-4.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjqoEt6qMMuNoG3vk2Vgtfd6k3NKXGJrTgJ1tVLGgUdnl8ctxPJqFYN2eFR2oxcSLj44Vq5DhQIUOGtmp3OD5SXmPvH2kn_PrvBgvKeZGgI0StUXo0IoJvwS0tGH-k2rza3FBAwaulid5Y=w900-h675-p-k-no",
+   "bytes": 224471,
+   "w": 900,
+   "h": 675,
+   "sha256": "4de8c237f09edfb6"
+  },
+  {
+   "file": "photo-5.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WicEHA6GNPDKPLaVG0oAgv9muStFjyXQnoTDORaWTExOgOtcM9-coQM8gtXaEM40tak6YmfN9dEKrwHVjLKcW2Dn1IiGHXRdqQJ2FUr4gbbD-Zfzw9ASREsPETw9OoAM4fA9To0eJeYw2Q=w900-h675-p-k-no",
+   "bytes": 199300,
+   "w": 900,
+   "h": 675,
+   "sha256": "b0d12f9842f6598e"
+  },
+  {
+   "file": "photo-6.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WilH9k8Bcz4wnmxalG3SXbblekQGDalMq_giSyudzyYwvB7OzO8YGBjcTamF-UOg-LHkM45oJWOrfA_E1eDG5tx76kq9KPPOuFrAuPvGpPB4_YuX50LgyEJG0onE8VsQJljnIv-iTxqYGkI=w900-h675-p-k-no",
+   "bytes": 285440,
+   "w": 900,
+   "h": 675,
+   "sha256": "12efa49d9f998de5"
+  }
+ ],
+ "photos_available_on_listing": 10
+}
